@@ -15,6 +15,7 @@ The Predictive Model
 
 Our team developed a predictive model using the University of California, Irvine (UCI) Online Shoppers Purchasing Intention dataset. The dataset contains 12,330 browsing sessions collected over one year, including information about pages visited, time spent browsing, exit rates, bounce rates, and visitor characteristics. We initially tested a logistic regression model before developing a more advanced Gradient Boosted Model.
 
+
 **What the Model Predicts**
 
 Our final model achieved an Area Under the Curve (AUC) score of 0.929, compared with 0.8866 for our baseline logistic regression model.
@@ -22,23 +23,28 @@ The Recommended Decision
 
 We recommend that the e-commerce marketing manager use the model to identify hesitant shoppers who may respond to a targeted 5% discount. Rather than automatically displaying discounts to every visitor, the retailer should prioritize customers whose predicted purchase probabilities fall within a middle-risk category.
 
+
 **The Dollars: Financial Impact**
 
 The primary financial benefit of our model comes from increasing conversions among hesitant shoppers while reducing unnecessary discounts to customers who would have purchased at full price. Eliminating unnecessary discounts would preserve revenues from consumers who would have made a purchase regardless, before accounting for any changes in customer behavior or implementation costs. Additional financial benefits could come from converting hesitant visitors who otherwise would have left without purchasing.
+
 
 **The Trust Story: Why We Believe the Model**
 
 Our model demonstrates strong predictive performance, with a final HistGradientBoosting model achieving an AUC of 0.929, demonstrating an improvement over the baseline logistic regression model. Using a SHAP analysis to examine which variables influenced individual predictions, PageValues consistently emerged as the strongest predictor, while ExitRates, Month, and VisitorType provided additional information. These findings help explain why the model assigns different purchase probabilities to different visitors.
 
+
 **Recognizing limitations**
 
 Our analysis identified two important limitations. First, the model performs less reliably for visitors with limited browsing activity because there is less behavioral information available. Second, purchasing behavior changes throughout the year. Holiday shopping patterns in November and December may differ substantially from those during spring and summer. The model should therefore be monitored and periodically updated as customer behavior changes.
+
 
 **Final Recommendation**
 
 Our analysis demonstrates that predictive analytics can help retailers better understand customer purchasing behavior and make more informed promotional decisions.
 
 With an AUC of 0.929, our model provides a strong foundation for identifying likely purchasers and potentially hesitant shoppers.
+
 
 We recommend that the e-commerce marketing manager take three steps:
 
@@ -47,6 +53,7 @@ We recommend that the e-commerce marketing manager take three steps:
 **2.**	Measure financial performance by comparing incremental purchases and costs
 
 **3.**	Expand the strategy if the pilot demonstrates a measurable improvement
+
 
 **Bottom Line**
 
