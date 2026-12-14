@@ -7,6 +7,7 @@ Final Project for ISOM 835, a model that predicts online shopping behaviour
 **SUBJECT:** Using a Predictive Model to Increase Online Purchases and Reduce Unnecessary Discounts
 
 **The Business Question**
+
 Online retailers face a challenge when deciding which customers should receive promotional discounts. Offering discounts to every visitor may encourage additional purchases, but it also reduces profit margins when customers would have purchased without an incentive. On the other hand, failing to offer discounts to hesitant shoppers may result in lost sales.
 
 Currently, the retailer provides similar discount pop-ups and chat prompts to all website visitors. Our goal is to improve this approach by identifying customers who may benefit from a limited-time 5% discount while preserving revenue from customers who are already likely to purchase.
